@@ -679,7 +679,7 @@
 #let keylime_cookie = recipe(
   "Key Lime Pie Cheesecake Cookies",
   "350°F",
-  "16 minutes",
+  "12 or 16 minutes",
   chill-time: "15 minutes",
   (
     ing(2 + 1/2, "cup", "all-purpose flour"),
@@ -698,10 +698,11 @@
     + Allow butter and cream cheese to reach room temperature. Preheat oven to 350°F.
     + Process graham crackers into fine crumbs using a food processor.
     + *In a separate bowl,* combine graham cracker crumbs, flour, baking powder, baking soda, cornstarch, and salt.
-    + Cream softened butter with both sugars until fluffy. Add milk and vanilla.
+    + Cream softened butter *(DO NOT INCLUDE CREAM CHEESE, IT IS FOR THE ICING)* with both sugars until fluffy. Add milk and vanilla.
     + Fold dry ingredients into wet mixture in two batches. Avoid overmixing.
-    + Divide dough into 16 portions and arrange on baking sheets.
-    + *Chill for 15 minutes.* Bake at 350°F for 16 minutes.
+    + Divide dough into 16 large cookie portions and arrange on baking sheets. _(In 2026, we did 36 portions and then baked for 12 minutes)_
+    + *Chill for 15 minutes.* 
+    + Bake at 350°F for 12 or 16 minutes.
     + Allow cookies to cool completely.
     + Add icing and garnish with graham cracker crumbs and lime zest.
   ]
@@ -735,6 +736,7 @@
   "Lemon Meltaway Cookies",
   "350°F",
   "10 minutes",
+  chill-time: "30 minutes",
   (
     ing(1, "cup", "powdered sugar"),
     ing(2, "stick", "butter", note: "softened"),
@@ -749,7 +751,7 @@
     + Scrape down bowl and combine egg yolks.
     + *In a seperate bowl*, combine flour, starch, and salt.
     + Add to lemon mixture.
-    + If dough is sticky you can chill for 30 minutes.
+    + Chill for 30 minutes.
     + Bake at 350°F for 8-10 minutes.
     + Let cookies cool.
     + Spoon Glaze over cookies.
@@ -781,7 +783,7 @@
   "10 minutes",
   freeze-time: "30 minutes + 15 minutes",
   (
-    ing(1 + 1/2, "cup", "Nutella"),
+    ing(1 + 1/2, "cup", "Nutella", note:"pre-frozen for 30ish minutes"),
     ing(1, "cup", "brown sugar"),
     ing(1/2, "cup", "granulated sugar"),
     ing(2, "stick", "butter", note: "softened"),
@@ -827,7 +829,7 @@
   ),
   [
     + In a small saucepan on medium-heat, melt butter until milk solids start to carmelize. Pour this brown butter into a bowl to the side to cool.
-    + Beat egss, granulated sugar, orange zet, and vanilla until thick and pale.
+    + Beat egss, granulated sugar, orange zest, and vanilla for around *5 minutes*, _until thick and pale._
     + Gently fold in brown rice flour, almond flour, tapioca starch, baking powder, and salt. *Try to keep as much air as possible in the batter.*
     + *With no streaks of flour left,* pour in the brown butter and gently fold in keeping as much air as possible.
     + *Chill dough in bowl for 1 hour*
@@ -989,7 +991,8 @@
   recipe(
   "Snickerdoodle Shortbread",
   "350°F",
-  "15 minutes",
+  "18-22 minutes",
+  chill-time: "2 hours",
   (
     ing(2, "cup", "all-purpose flour"),
     ing(1, "tsp", "salt"),
@@ -1003,8 +1006,11 @@
     + Add in the vanilla extract.
     + *In a large bowl,* mix flour, salt, and cinnamon.
     + Slowly add dry ingredients, _do not overmix_.
-    + Turn out completed dough onto a floured surface, 
-    + See original for the rest of instructions. Troy is struggling to type this in.
+    + Turn out completed dough onto a floured surface, and created 2 logs.
+    + Roll in parchment paper and *Chill for 2 hours*.
+    + Unroll onto a cutting board and slice quarter to half inch slices. _You should get about 16-20 cookies_.
+    + Bake for 18-22. *Rotate the pan halfway through*. _They should come out with a golden ring around the edge with a little give in the center._
+    + See original for more clarity
   ]
 )
 set align(right)
@@ -1014,14 +1020,21 @@ pad(x: 1.25in, tiaoma.qrcode("https://bakingthegoods.com/snickerdoodle-shortbrea
 
 #let ssb_icing = recipe(
   "Icing",
-  "350°F",
-  "15 minutes",
+  "Room Temp",
+  "0 minutes",
   (
     ing(1, "cup", "powdered sugar", note: "shifted"),
     ing(2, "tbsp", "lemon juice"),
   ),
   [
-    + 
+    + Whisk cinnamon and sugar
+    + Sift powdered sugar into a medium bowl.
+    + Whisk in lemon juice slowly, _it should run smooth like a ribbon off of the whisk_.
+      - If it feels too thin, add more sifted powdered sugar.
+      - If it feels to thick, add a bit more lemon juice.
+    + Wave the whisk in a zig-zag to drizzle the icing.
+    + Sprinkle the cinnamon sugar mix while the icing is still wet.
+    + Let sit for at least an hour.
   ]
 )
 
@@ -1148,3 +1161,50 @@ pad(x: 1.25in, tiaoma.qrcode("https://bakingthegoods.com/snickerdoodle-shortbrea
 #chocochip_bites
 #pagebreak()
 #chocolatecookiecake
+
+#pagebreak()
+
+  #align(
+    center + top,
+    columns(
+      gutter: 4%,
+      [
+        = 2026 Notes/Changelog
+      ]
+    )
+  )
+
+  #v(8pt)
+  #line(length: 100%)
+
++ OB Madeleines
+  - Typo on zest for OB Madeleines
+  - Clarifying the timing on beating the wets.
+  - *Dough ready @ 1045*
+  - Still a second batch with a few left over.
++ Key Lime Cookies
+  - We did 36 instead of 16. *Still need to log timing.* 12 mins
+  - We also accidentally added cream cheese to the cookie dough.
+  - We just have icing
++ Nutella
+  - Freeze Nutella for 30ish minutes prior to initial scooping for easier manipulation.
+  - We will have a second batch after more freezing.
+  - Explore Baby Nutella Cookie Bites
++ Lemon Meltaway
+  - Made the chilling on lemon meltaway explicit
+  - 1105
+  - Icing and baking
++ Choco-crinkle cookies
+  - in fridge
++ PB Blossoms
+  - make sure we call out how small balls should be.
++ Snickerdoodle Shortbread
+  - I have updated the chill annotation.
++ Gingersnap
+  - 
++ Cookie Cake
+  - We are using chocolate chips instead of chopped chocolate.
++ Chai  Snickerdoodle
++ Snowball
++ Chocolate Chip Bites
+
